@@ -12,6 +12,16 @@ dist
 dist-ssr
 *.local
 
+# Font source packages (never commit these - only compiled webfonts)
+public/ouroboros/
+*.ufo/
+*.glyphs
+*.glif
+documentation/specimen/
+*.eot
+*.otf
+*.ttf
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
